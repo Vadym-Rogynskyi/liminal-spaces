@@ -1,2 +1,1 @@
-# liminal-spaces
-Liminal Spaces — Atmospheric 3D exploration of transitional architectures and psychological thresholds.
+# Liminal Spaces\n\nAtmospheric 3D exploration of transitional architectures and psychological thresholds.\n\n**Tech:** Three.js · Fog · Soft lighting\n\nVadym Rogynskyi · 2026
